@@ -1,3 +1,8 @@
+<!-- DRIVELINK-BANNER-START -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/N0M4Dcode/DriveLink-Community/main/Assets/Branding/DriveLink-Banner.webp" alt="DriveLink - Your hardware. Your drive. Your control." width="100%">
+</p>
+<!-- DRIVELINK-BANNER-END -->
 # DriveLink
 
 ### Your hardware. Your drive. Your control.
